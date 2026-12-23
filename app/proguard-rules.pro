@@ -1,0 +1,22 @@
+-keepattributes
+-keepattributes
+-keepattributes
+-keep,allowobfuscation,allowshrinking interface retrofit2.Call
+-keep,allowobfuscation,allowshrinking class retrofit2.Response
+-dontwarn retrofit2.KotlinExtensions
+-keep,allowobfuscation,allowshrinking class kotlin.coroutines.Continuation
+-keep interface com.example.shalatku.data.ReminderApiService { *; }
+-keep interface com.example.shalatku.data.PrayerScheduleApiService { *; }
+-keepattributes
+-keep class com.google.gson.** { *; }
+-keep class com.google.gson.stream.** { *; }
+-dontwarn com.google.gson.**
+-keep class com.example.shalatku.data.Reminder { <fields>; }
+-keep class com.example.shalatku.data.TimingsResponse { <fields>; }
+-keep class com.example.shalatku.data.TimingsData { <fields>; }
+-keep class com.example.shalatku.data.QiblaResponse { <fields>; }
+-keep class com.example.shalatku.data.QiblaData { <fields>; }
+-keep class com.example.shalatku.data.PrayerLogEntry { *; }
+-dontwarn androidx.room.**
+-keep class com.google.android.gms.location.** { *; }
+-dontwarn com.google.android.gms.**
